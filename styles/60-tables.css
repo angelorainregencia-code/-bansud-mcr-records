@@ -1,0 +1,10 @@
+/* ── tables ── */
+.tablewrap{overflow-x:auto;position:relative}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:.7rem .75rem;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-size:13px;font-weight:700;color:var(--ink);background:#f8f9fa;white-space:nowrap}
+tbody tr:nth-child(even) td{background:#fafbfc}
+tbody tr:hover td{background:var(--red-soft)}
+td b{font-weight:700}
+.empty{padding:2rem 1rem;text-align:center;color:var(--muted);border:1px dashed #d5d9de;border-radius:var(--r);background:#fafbfc}
+.empty b{display:block;color:var(--ink);font-size:16px;margin-bottom:.2rem}

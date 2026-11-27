@@ -1,0 +1,19 @@
+/* ── stage track ── */
+.track{list-style:none;margin:0 auto;padding:0;display:flex;align-items:flex-start;max-width:620px}
+.track li{flex:1;position:relative;text-align:center;font-size:12px;color:var(--muted);min-width:0}
+.track li::before{content:"";position:absolute;top:10px;left:-50%;width:100%;height:2px;background:#d9dde2}
+.track li:first-child::before{display:none}
+.track li i{position:relative;z-index:1;display:grid;place-items:center;width:22px;height:22px;margin:0 auto 4px;border-radius:50%;background:#fff;border:2px solid #b8c0c9;font:700 11px/1 var(--sans);font-style:normal;color:#7b8590}
+.track li.done{color:var(--ink)}
+.track li.done::before,.track li.cur::before{background:var(--side)}
+.track li.done i{background:var(--side);border-color:var(--side);color:#fff}
+.track li.cur{color:var(--ink);font-weight:700}
+.track li.cur i{border-color:var(--gold);background:var(--gold);color:var(--ink);box-shadow:0 0 0 4px var(--gold-soft)}
+.track li.stop{color:var(--danger);font-weight:700}
+.track li.stop i{background:var(--danger);border-color:var(--danger);color:#fff}
+.track.mini{min-width:150px;max-width:190px;margin:0}
+.track.mini li span{display:none}
+.track.mini li i{width:14px;height:14px;font-size:0;margin:0 auto}
+.track.mini li::before{top:6px}
+.track.mini li.cur i{box-shadow:0 0 0 3px var(--gold-soft)}
+.trackbox{background:#f8f9fa;border:1px solid var(--line);border-radius:var(--r);padding:.9rem .6rem .6rem;margin:.4rem 0 1rem}

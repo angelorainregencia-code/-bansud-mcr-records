@@ -1,0 +1,15 @@
+{
+  "name": "bansud-mcr-death-records",
+  "private": true,
+  "description": "MCR → MHO → MCR death record tracking and retrieval (front-end prototype)",
+  "scripts": {
+    "check": "node tools/check-structure.js",
+    "map": "node tools/function-map.js",
+    "test": "node tests/workflow.test.js",
+    "test:units": "node tests/units.test.js",
+    "test:all": "node tools/check-structure.js && node tests/units.test.js && node tests/workflow.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^30.1.3"
+  }
+}

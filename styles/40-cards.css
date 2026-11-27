@@ -1,0 +1,16 @@
+/* ── cards (AdminLTE header + body) ── */
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:1.25rem;margin-bottom:1.2rem}
+.card-h{display:flex;align-items:center;gap:.6rem;margin:-1.25rem -1.25rem 1.1rem;padding:.85rem 1.25rem;border-bottom:1px solid var(--line)}
+.card-h svg{width:20px;height:20px;color:var(--ink);fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.card-h h3{margin:0}
+.card.hot{background:linear-gradient(140deg,var(--red) 0%,#8f1d1d 100%);color:#fff}
+.card.hot .card-h{border-bottom-color:rgba(255,255,255,.22)}
+.card.hot h3,.card.hot .card-h svg{color:#fff}
+.ovgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1.2rem;align-items:start}
+.trow{display:grid;grid-template-columns:1fr auto;gap:0 1rem;padding:.8rem 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.trow:last-child{border-bottom:0}
+.trow span{font-size:14px;opacity:.9}
+.trow b{font-size:30px;font-weight:800;line-height:1.1;grid-row:span 2;align-self:center;letter-spacing:-.02em}
+.trow small{font-size:12px;opacity:.75}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:.8rem 1.6rem}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.8rem 1.2rem}

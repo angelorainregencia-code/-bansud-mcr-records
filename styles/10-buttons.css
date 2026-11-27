@@ -1,0 +1,15 @@
+/* ── buttons (pill, like the Contact us button) ── */
+.btn{display:inline-flex;align-items:center;gap:.4rem;background:var(--ink);color:#fff;border:0;border-radius:999px;padding:.55rem 1.15rem;font:inherit;font-weight:600;cursor:pointer;transition:background .15s}
+.btn:hover{background:#000}
+.btn.pill{background:var(--red)}
+.btn.pill:hover{background:var(--red-d)}
+.btn.sec{background:#eef0f3;color:var(--ink)}
+.btn.sec:hover{background:#e1e4e9}
+.btn.bad{background:var(--danger)}
+.btn.bad:hover{background:#b02a37}
+.btn.sm{padding:.3rem .8rem;font-size:13px}
+.btn.big{padding:.9rem 1.7rem;font-size:16px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.spread{justify-content:space-between}

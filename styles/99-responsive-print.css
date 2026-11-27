@@ -1,0 +1,29 @@
+/* ── responsive ── */
+@media (max-width:1000px){
+  .lhero{grid-template-columns:1fr}
+  .lwin{padding-bottom:5.5rem}
+  .float{left:.5rem}
+  .ovgrid{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .shell{grid-template-columns:minmax(0,1fr)}
+  .side{position:fixed;left:0;top:0;bottom:0;width:var(--sidew);z-index:60;transform:translateX(-102%);transition:transform .2s}
+  .shell.open .side{transform:none;box-shadow:6px 0 24px rgba(0,0,0,.35)}
+  .shell.open .scrim{display:block;position:fixed;inset:0;background:rgba(17,24,39,.5);z-index:55}
+  .burger{display:block}
+}
+@media (max-width:520px){
+  dl.kv{grid-template-columns:1fr}
+  dl.kv dt{margin-top:.4rem}
+  .track li span{font-size:10.5px}
+  .barrow{grid-template-columns:96px 1fr 28px}
+  .sbox-in span{max-width:62%}
+  .lnav .btn{padding:.5rem .9rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{
+  body *{visibility:hidden}
+  .permit,.permit *{visibility:visible}
+  .permit{position:absolute;left:0;top:0;width:100%}
+}
+.bootmsg{padding:4rem 1rem;text-align:center;color:var(--muted,#6b7280);font-weight:600}

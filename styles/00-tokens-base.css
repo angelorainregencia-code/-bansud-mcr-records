@@ -1,0 +1,28 @@
+:root{
+  /* brand: PocketDevs red on a charcoal AdminLTE frame */
+  --red:#dc2626; --red-d:#b91c1c; --red-soft:#fde8e8;
+  --ink:#111827; --text:#1f2937; --muted:#6b7280;
+  --side:#343a40; --side-2:#3f474e; --side-line:#4b545c; --side-text:#c2c7d0;
+  --bg:#f4f6f9; --card:#fff; --line:#e5e7eb; --line-2:#f0f2f5;
+  --teal:#17a2b8; --green:#28a745; --yellow:#ffc107; --danger:#dc3545; --blue:#007bff;
+  --gold:#e0a82e; --gold-soft:#fdf3d7;
+  --ok:#1e7e34; --ok-bg:#dff3e4; --warn:#8a5a00; --warn-bg:#fff0c2;
+  --bad:#b02a37; --bad-bg:#fbe3e5; --info:#0f6e80; --info-bg:#d9f0f4; --done:#495057; --done-bg:#e9ecef;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --r:6px; --shadow:0 0 1px rgba(0,0,0,.13),0 1px 3px rgba(0,0,0,.18);
+  --sidew:250px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:15px/1.55 var(--sans);background:var(--bg);color:var(--text)}
+h1,h2,h3,h4{margin:0 0 .5rem;line-height:1.2;color:var(--ink)}
+h2{font-size:28px;font-weight:800;letter-spacing:-.01em}
+h3{font-size:18px;font-weight:700}
+h4{font-size:14px;font-weight:700;margin:1rem 0 .5rem}
+a{color:var(--red)}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.right{text-align:right}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

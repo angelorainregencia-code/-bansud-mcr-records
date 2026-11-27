@@ -1,0 +1,9 @@
+/* ── forms ── */
+label{display:block;font-size:13px;font-weight:600;margin-bottom:.25rem;color:var(--ink)}
+input,select,textarea{width:100%;padding:.58rem .75rem;border:1px solid #ced4da;border-radius:var(--r);font:inherit;background:#fff;color:var(--text)}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--red-soft);border-color:var(--red)}
+input[type=file]{padding:.4rem}
+textarea{min-height:84px;resize:vertical}
+.field{margin-bottom:.7rem}
+.checks label{font-weight:400;display:flex;gap:.55rem;align-items:flex-start;margin-bottom:.45rem;color:var(--text)}
+.checks input{width:auto;margin-top:.28rem;accent-color:var(--red)}
